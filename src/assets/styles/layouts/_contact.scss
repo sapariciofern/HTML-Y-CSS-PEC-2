@@ -1,0 +1,96 @@
+@use "../mixins";
+@use "../functions";
+
+@layer layouts {
+  .contact {
+    display: grid;
+    gap: 2.5rem;
+    min-height: 60svh;
+
+    @include mixins.breakpoint-up(lg) {
+      grid-template-columns: 1fr 1.4fr;
+      align-items: start;
+    }
+  }
+
+  .contact__info {
+    font-style: normal;
+  }
+
+  .contact__list {
+    display: grid;
+    gap: 1rem;
+    padding: 0;
+    margin: 0;
+    list-style: none;
+  }
+
+  .contact__item {
+    display: flex;
+    gap: 1rem;
+    align-items: baseline;
+  }
+
+  .contact__icon {
+    flex: none;
+    width: functions.to-rem(24px);
+    color: var(--color-brand);
+    text-align: center;
+  }
+
+  .contact__form {
+    container: contact-form / inline-size;
+  }
+
+  .contact-form {
+    display: grid;
+    gap: 1.25rem;
+    padding: clamp(1.25rem, 6cqi, 2.5rem);
+    background-color: color-mix(in oklch, var(--color-brand) 8%, #ffffff);
+    border: 1px solid oklch(86% 0.05 255);
+    border-radius: var(--radius);
+
+    @container contact-form (min-width: 32rem) {
+      grid-template-columns: 1fr 1fr;
+    }
+  }
+
+  .contact-form__group {
+    display: grid;
+    gap: 0.35rem;
+
+    &:has(:user-invalid) .contact-form__error {
+      display: block;
+    }
+
+    &:has(:user-invalid) .form-control,
+    &:has(:user-invalid) .form-select {
+      border-color: oklch(58% 0.22 25);
+    }
+
+    &:has(:user-valid) .form-control,
+    &:has(:user-valid) .form-select {
+      border-color: oklch(66% 0.17 150);
+    }
+  }
+
+  .contact-form__group--full {
+    @container contact-form (min-width: 32rem) {
+      grid-column: 1 / -1;
+    }
+  }
+
+  .contact-form__label {
+    font-weight: 500;
+  }
+
+  .contact-form__message {
+    min-height: clamp(8rem, 20dvh, 16rem);
+  }
+
+  .contact-form__error {
+    display: none;
+    font-size: 0.875rem;
+    color: oklch(48% 0.2 25);
+  }
+}

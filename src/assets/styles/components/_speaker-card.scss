@@ -1,0 +1,58 @@
+@use "../mixins";
+
+@layer components {
+  .speaker-card {
+    height: 100%;
+    overflow: hidden;
+    transition: transform 0.2s ease;
+  }
+
+  .speaker-card__photo {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    background-color: var(--color-surface);
+  }
+
+  .speaker-card__body {
+    text-align: center;
+  }
+
+  .speaker-card__name {
+    margin-block-end: 0.5rem;
+    font-size: clamp(1.1rem, 6cqi, 1.5rem);
+  }
+
+  .speaker-card__role {
+    margin-block-end: 0.5rem;
+    font-size: 0.875rem;
+    font-weight: 500;
+    color: var(--color-brand);
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+  }
+
+  .speaker-card__bio {
+    margin: 0;
+    font-size: 0.9375rem;
+  }
+
+  @container speaker (min-width: 30rem) {
+    .speaker-card {
+      display: grid;
+      grid-template-columns: 2fr 3fr;
+    }
+
+    .speaker-card__photo {
+      height: 100%;
+      aspect-ratio: auto;
+    }
+
+    .speaker-card__body {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      text-align: start;
+    }
+  }
+}

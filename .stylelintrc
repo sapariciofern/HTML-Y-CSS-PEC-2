@@ -1,0 +1,28 @@
+{
+  "extends": ["stylelint-config-recommended-scss", "stylelint-config-recess-order"],
+  "rules": {
+    "selector-class-pattern": [
+      "^[a-z][a-z0-9]*(-[a-z0-9]+)*(__[a-z0-9]+(-[a-z0-9]+)*)?(--[a-z0-9]+(-[a-z0-9]+)*)?$",
+      {
+        "message": "Las clases deben seguir la nomenclatura BEM: bloque, bloque__elemento, bloque--modificador (en kebab-case)."
+      }
+    ],
+    "selector-max-id": 0,
+    "selector-max-compound-selectors": 3,
+    "selector-no-qualifying-type": [true, { "ignore": ["attribute"] }],
+    "selector-pseudo-element-colon-notation": "double",
+    "max-nesting-depth": [3, { "ignore": ["pseudo-classes"], "ignoreAtRules": ["media", "container", "supports", "include", "layer"] }],
+    "color-named": "never",
+    "color-hex-length": "long",
+    "declaration-no-important": true,
+    "declaration-block-no-redundant-longhand-properties": true,
+    "property-no-vendor-prefix": true,
+    "value-no-vendor-prefix": true,
+    "selector-no-vendor-prefix": true,
+    "shorthand-property-no-redundant-values": true,
+    "length-zero-no-unit": true,
+    "scss/dollar-variable-pattern": "^[a-z][a-z0-9]*(-[a-z0-9]+)*$",
+    "scss/at-mixin-pattern": "^[a-z][a-z0-9]*(-[a-z0-9]+)*$",
+    "scss/at-function-pattern": "^[a-z][a-z0-9]*(-[a-z0-9]+)*$"
+  }
+}

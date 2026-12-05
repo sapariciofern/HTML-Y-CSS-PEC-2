@@ -1,0 +1,106 @@
+<!doctype html>
+
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Jornadas y concurso literario Palabras Vivas: charlas, talleres y cursos de escritura."
+    />
+    <link rel="stylesheet" type="text/css" href="./assets/styles/main.scss" />
+    <link rel="icon" type="image/svg+xml" href="./assets/images/logo.svg" />
+    <!-- do not remove this line! -->
+    <title>Palabras Vivas · Jornadas y concurso literario</title>
+  </head>
+  <body>
+    <include src="./views/header.html"></include>
+    <main class="page">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="container">
+          <div class="hero__poster">
+            <p class="hero__kicker">Jornadas y concurso literario</p>
+            <img
+              class="hero__image"
+              src="./assets/images/hero.svg"
+              alt="Un libro abierto con una pluma"
+              width="400"
+              height="320"
+            />
+            <h1 class="hero__title" id="hero-title">
+              Dale vida a las palabras
+            </h1>
+            <p class="hero__tagline">
+              Charlas con autores, talleres y cursos de escritura. Y un concurso
+              abierto a todas las personas que quieran contar su historia.
+            </p>
+            <div class="hero__actions">
+              <a class="btn btn-primary" href="./speakers.html"
+                >Conoce a los ponentes</a
+              >
+              <a class="btn btn-outline-primary" href="./contest.html"
+                >Participa en el concurso</a
+              >
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section highlights" aria-labelledby="highlights-title">
+        <div class="container">
+          <h2 class="page-title" id="highlights-title">Qué encontrarás</h2>
+          <ul class="highlights__grid">
+            <li class="highlights__item">
+              <article class="card highlights__card">
+                <div class="card-body">
+                  <i
+                    class="fa-solid fa-microphone-lines highlights__icon"
+                    aria-hidden="true"
+                  ></i>
+                  <h3 class="card-title highlights__title">Charlas</h3>
+                  <p class="card-text">
+                    Autores y autoras comparten su proceso creativo y responden
+                    a tus preguntas.
+                  </p>
+                </div>
+              </article>
+            </li>
+            <li class="highlights__item">
+              <article class="card highlights__card">
+                <div class="card-body">
+                  <i
+                    class="fa-solid fa-pen-nib highlights__icon"
+                    aria-hidden="true"
+                  ></i>
+                  <h3 class="card-title highlights__title">Talleres</h3>
+                  <p class="card-text">
+                    Cursos prácticos de escritura para todos los niveles, con
+                    plazas limitadas.
+                  </p>
+                </div>
+              </article>
+            </li>
+            <li class="highlights__item">
+              <article class="card highlights__card">
+                <div class="card-body">
+                  <i
+                    class="fa-solid fa-trophy highlights__icon"
+                    aria-hidden="true"
+                  ></i>
+                  <h3 class="card-title highlights__title">Concurso</h3>
+                  <p class="card-text">
+                    Envía tu relato y compite por la publicación en la antología
+                    de las jornadas.
+                  </p>
+                </div>
+              </article>
+            </li>
+          </ul>
+        </div>
+      </section>
+    </main>
+    <include src="./views/footer.html"></include>
+    <script type="module" src="./assets/scripts/main.js"></script>
+    <!-- do not remove this line! -->
+  </body>
+</html>

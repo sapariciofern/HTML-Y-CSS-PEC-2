@@ -1,0 +1,21 @@
+$font-family-sans-serif:
+  "Roboto",
+  -apple-system,
+  blinkmacsystemfont,
+  "Segoe UI",
+  "Helvetica Neue",
+  arial,
+  sans-serif;
+$font-family-serif: "Georgia", "Times New Roman", serif;
+
+$color-primary: #1f6fd0;
+$color-ink: #0b2a55;
+$color-accent: #f0a53a;
+$color-text: #2c3e5a;
+
+$breakpoints: (
+  "sm": 576px,
+  "md": 768px,
+  "lg": 992px,
+  "xl": 1200px,
+);

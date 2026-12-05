@@ -1,0 +1,125 @@
+<!doctype html>
+
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Contacta con la organización de Palabras Vivas e inscríbete a talleres y concurso."
+    />
+    <link rel="stylesheet" type="text/css" href="./assets/styles/main.scss" />
+    <link rel="icon" type="image/svg+xml" href="./assets/images/logo.svg" />
+    <!-- do not remove this line! -->
+    <title>Contacto e inscripción · Palabras Vivas</title>
+  </head>
+  <body>
+    <include src="./views/header.html"></include>
+    <main class="page section">
+      <div class="container">
+        <h1 class="page-title">Contacto e inscripción</h1>
+        <div class="contact">
+          <address class="contact__info">
+            <p>
+              ¿Tienes dudas o quieres apuntarte a un taller o al concurso?
+              Escríbenos o visítanos.
+            </p>
+            <ul class="contact__list">
+              <li class="contact__item">
+                <i
+                  class="fa-solid fa-location-dot contact__icon"
+                  aria-hidden="true"
+                ></i>
+                <span>Biblioteca Municipal, Plaza Mayor, 1</span>
+              </li>
+              <li class="contact__item">
+                <i
+                  class="fa-solid fa-envelope contact__icon"
+                  aria-hidden="true"
+                ></i>
+                <a href="mailto:cultura@palabrasvivas.example"
+                  >cultura@palabrasvivas.example</a
+                >
+              </li>
+              <li class="contact__item">
+                <i
+                  class="fa-solid fa-clock contact__icon"
+                  aria-hidden="true"
+                ></i>
+                <span>Lunes a viernes, de 10:00 a 14:00</span>
+              </li>
+            </ul>
+          </address>
+
+          <div class="contact__form">
+            <form
+              class="contact-form"
+              name="contacto"
+              method="post"
+              data-netlify="true"
+            >
+              <input type="hidden" name="form-name" value="contacto" />
+              <div class="contact-form__group">
+                <label class="contact-form__label" for="name">Nombre</label>
+                <input
+                  class="form-control"
+                  type="text"
+                  id="name"
+                  name="name"
+                  autocomplete="name"
+                  required
+                />
+                <span class="contact-form__error">Indica tu nombre.</span>
+              </div>
+              <div class="contact-form__group">
+                <label class="contact-form__label" for="email">
+                  Correo electrónico
+                </label>
+                <input
+                  class="form-control"
+                  type="email"
+                  id="email"
+                  name="email"
+                  autocomplete="email"
+                  required
+                />
+                <span class="contact-form__error">
+                  Introduce un correo válido.
+                </span>
+              </div>
+              <div class="contact-form__group contact-form__group--full">
+                <label class="contact-form__label" for="topic">Motivo</label>
+                <select class="form-select" id="topic" name="topic" required>
+                  <option value="">Selecciona una opción</option>
+                  <option value="taller">Inscripción a un taller</option>
+                  <option value="concurso">Participar en el concurso</option>
+                  <option value="otro">Otra consulta</option>
+                </select>
+                <span class="contact-form__error">Elige un motivo.</span>
+              </div>
+              <div class="contact-form__group contact-form__group--full">
+                <label class="contact-form__label" for="message">
+                  Mensaje
+                </label>
+                <textarea
+                  class="form-control contact-form__message"
+                  id="message"
+                  name="message"
+                  rows="5"
+                  required
+                ></textarea>
+                <span class="contact-form__error">Escribe tu mensaje.</span>
+              </div>
+              <div class="contact-form__group contact-form__group--full">
+                <button class="btn btn-primary" type="submit">Enviar</button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </main>
+    <include src="./views/footer.html"></include>
+    <script type="module" src="./assets/scripts/main.js"></script>
+    <!-- do not remove this line! -->
+  </body>
+</html>

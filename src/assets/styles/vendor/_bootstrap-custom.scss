@@ -1,0 +1,66 @@
+@use "../variables";
+@use "../functions";
+
+$enable-dark-mode: false;
+$enable-shadows: false;
+$enable-negative-margins: false;
+
+$primary: variables.$color-primary;
+$body-color: variables.$color-text;
+$body-bg: #ffffff;
+$link-color: variables.$color-primary;
+$link-decoration: none;
+
+$font-family-base: variables.$font-family-sans-serif;
+$headings-font-family: variables.$font-family-serif;
+$headings-font-weight: 400;
+$headings-color: variables.$color-ink;
+
+$border-radius: functions.to-rem(8px);
+$border-radius-lg: functions.to-rem(16px);
+
+// Botones
+$btn-padding-y: functions.to-rem(10px);
+$btn-padding-x: functions.to-rem(24px);
+$btn-font-weight: 500;
+$btn-border-radius: 2rem;
+
+// Formularios
+$input-padding-y: functions.to-rem(10px);
+$input-border-color: functions.tint(variables.$color-primary, 70%);
+$input-focus-border-color: variables.$color-primary;
+$input-focus-box-shadow: 0 0 0 0.25rem rgba(variables.$color-primary, 0.25);
+
+// Navbar
+$navbar-padding-y: 0.75rem;
+$navbar-brand-font-size: 1.25rem;
+$navbar-light-color: variables.$color-ink;
+$navbar-light-hover-color: variables.$color-primary;
+$navbar-light-active-color: variables.$color-primary;
+$navbar-light-brand-color: variables.$color-ink;
+$navbar-light-brand-hover-color: variables.$color-primary;
+$nav-link-font-weight: 500;
+
+// Tarjetas
+$card-border-color: functions.tint(variables.$color-primary, 82%);
+$card-border-radius: functions.to-rem(12px);
+$card-spacer-y: 1.25rem;
+$card-spacer-x: 1.25rem;
+$card-title-spacer-y: 0.5rem;
+$card-cap-bg: #e3f0fc;
+
+@import "bootstrap/scss/functions";
+@import "bootstrap/scss/variables";
+@import "bootstrap/scss/variables-dark";
+@import "bootstrap/scss/maps";
+@import "bootstrap/scss/mixins";
+@import "bootstrap/scss/root";
+@import "bootstrap/scss/reboot";
+@import "bootstrap/scss/containers";
+@import "bootstrap/scss/buttons";
+@import "bootstrap/scss/forms";
+@import "bootstrap/scss/transitions";
+@import "bootstrap/scss/nav";
+@import "bootstrap/scss/navbar";
+@import "bootstrap/scss/card";
+@import "bootstrap/scss/helpers/visually-hidden";

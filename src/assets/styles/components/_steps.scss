@@ -1,0 +1,40 @@
+@layer components {
+  .steps {
+    padding: 0;
+    margin: 0;
+    list-style: none;
+    counter-reset: step;
+  }
+
+  .steps__item {
+    display: grid;
+    grid-template-columns: 2.25rem 1fr;
+    gap: 0 1rem;
+    padding-block: 1rem;
+    counter-increment: step;
+
+    &::before {
+      display: grid;
+      grid-row: span 2;
+      place-items: center;
+      width: 2.25rem;
+      height: 2.25rem;
+      font-size: 0.875rem;
+      color: var(--color-brand);
+      content: counter(step);
+      border: 1px solid var(--color-border);
+      border-radius: 50%;
+    }
+  }
+
+  .steps__title {
+    margin: 0;
+    font-family: var(--bs-body-font-family);
+    font-size: 1.125rem;
+    font-weight: 700;
+  }
+
+  .steps__text {
+    margin: 0;
+  }
+}

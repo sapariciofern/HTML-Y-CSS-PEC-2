@@ -1,0 +1,133 @@
+<!doctype html>
+
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Bases del concurso literario Palabras Vivas."
+    />
+    <link rel="stylesheet" type="text/css" href="./assets/styles/main.scss" />
+    <link rel="icon" type="image/svg+xml" href="./assets/images/logo.svg" />
+    <!-- do not remove this line! -->
+    <title>Concurso literario · Palabras Vivas</title>
+  </head>
+  <body>
+    <include src="./views/header.html"></include>
+    <main class="page">
+      <header class="article-hero">
+        <img
+          class="article-hero__icon"
+          src="./assets/images/logo.svg"
+          alt=""
+          width="64"
+          height="64"
+        />
+        <h1 class="article-hero__title">
+          Concurso literario<br />
+          Bases y participación
+        </h1>
+        <p class="article-hero__author">Organiza: Concejalía de Cultura</p>
+      </header>
+
+      <div class="container">
+        <article class="article">
+          <div class="article__intro">
+            <p class="article__lead">
+              Una historia de hasta 1.500 palabras. Un tema libre. Una sola
+              condición: que sea inédita.
+            </p>
+            <p>
+              El concurso está abierto a cualquier persona mayor de 14 años
+              residente en el municipio o vinculada a él. Las obras
+              seleccionadas se publicarán en la antología de las jornadas y las
+              tres mejores recibirán un premio en la gala de clausura.
+            </p>
+          </div>
+
+          <section class="article__section" aria-labelledby="steps-title">
+            <h2 class="visually-hidden" id="steps-title">Cómo participar</h2>
+            <ol class="steps">
+              <li class="steps__item">
+                <h3 class="steps__title">Inscríbete</h3>
+                <p class="steps__text">
+                  Rellena el formulario de la página de contacto indicando que
+                  quieres participar en el concurso.
+                </p>
+              </li>
+              <li class="steps__item">
+                <h3 class="steps__title">Envía tu relato</h3>
+                <p class="steps__text">
+                  Manda tu obra en formato PDF, sin firmar y con un seudónimo,
+                  antes de la fecha límite.
+                </p>
+              </li>
+              <li class="steps__item">
+                <h3 class="steps__title">Fallo del jurado</h3>
+                <p class="steps__text">
+                  Un jurado de profesionales de la literatura leerá las obras y
+                  anunciará las ganadoras durante la clausura.
+                </p>
+              </li>
+            </ol>
+          </section>
+
+          <section aria-labelledby="rules-title">
+            <h2 class="article__lead" id="rules-title">
+              Lo que tienes que saber antes de escribir.
+            </h2>
+            <ul class="article__list">
+              <li>Extensión máxima: 1.500 palabras.</li>
+              <li>Un único relato por persona, inédito y original.</li>
+              <li>Formato PDF, con seudónimo y sin datos personales.</li>
+              <li>
+                Fecha límite de entrega:
+                <time datetime="2027-03-15">15 de marzo de 2027</time>.
+              </li>
+            </ul>
+          </section>
+
+          <section class="article__section" aria-label="Palabras del jurado">
+            <blockquote class="article__quote">
+              <p>
+                Un buen relato es el que nos obliga a releer la última línea.
+              </p>
+              <footer class="article__quote-source">
+                — <cite>Presidencia del jurado</cite>
+              </footer>
+            </blockquote>
+          </section>
+
+          <section aria-labelledby="jury-title">
+            <h2 class="article__lead" id="jury-title">
+              Un jurado con mucha experiencia leyendo.
+            </h2>
+            <p>
+              Valoraremos la originalidad, el uso del lenguaje y la fuerza de la
+              historia. Todas las obras se evalúan de forma anónima y el fallo
+              del jurado es inapelable.
+            </p>
+          </section>
+
+          <figure class="article__figure">
+            <img
+              class="article__image"
+              src="./assets/images/gallery.svg"
+              alt="Ilustración de una galería de imágenes"
+              width="800"
+              height="450"
+              loading="lazy"
+            />
+            <figcaption class="article__caption">
+              Imágenes de la gala de la edición anterior (próximamente).
+            </figcaption>
+          </figure>
+        </article>
+      </div>
+    </main>
+    <include src="./views/footer.html"></include>
+    <script type="module" src="./assets/scripts/main.js"></script>
+    <!-- do not remove this line! -->
+  </body>
+</html>

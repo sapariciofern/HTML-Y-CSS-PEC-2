@@ -1,0 +1,41 @@
+$speakers-gap: 1.5rem;
+
+@layer layouts {
+  .speakers {
+    container: speakers / inline-size;
+  }
+
+  .speakers__grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: $speakers-gap;
+    padding: 0;
+    margin: 0;
+    list-style: none;
+
+    @media (hover: hover) {
+      &:has(.speaker-card:hover) .speaker-card:not(:hover) {
+        opacity: 0.7;
+      }
+    }
+  }
+
+  .speakers__item {
+    flex: 0 0 100%;
+    container: speaker / inline-size;
+
+    @container speakers (min-width: 36rem) {
+      flex-basis: calc((100% - #{$speakers-gap}) / 2);
+    }
+
+    @container speakers (min-width: 60rem) {
+      flex-basis: calc((100% - #{$speakers-gap * 2}) / 3);
+    }
+  }
+
+  .speakers__note {
+    margin-block-start: 2.5rem;
+    color: var(--color-brand);
+    text-align: center;
+  }
+}
